@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi · Sekretaris AI</title><link rel="icon" href="icons/icon-192.png"><style>
+:root{--navy:#1F3A5F;--ink:#1a202c;--muted:#5b6b80;--line:#dde3ea}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#f3f5f8}
+header{background:var(--navy);color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:24px 20px 60px;background:#fff;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+h1{font-size:1.6rem;margin:.2em 0}h2{font-size:1.15rem;margin:1.8em 0 .4em;color:var(--navy)}
+.tgl{color:var(--muted);font-size:.9rem}table{border-collapse:collapse;width:100%;font-size:.93rem;margin:8px 0}
+td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:#f6f8fb}
+.kotak{background:#fff8e6;border:1px solid #f2dca3;border-radius:10px;padding:10px 14px}
+footer{max-width:760px;margin:0 auto;padding:16px 20px;color:var(--muted);font-size:.85rem}
+a{color:#2C5282}
+</style></head>
+<body><header><a href="./">← Sekretaris AI</a></header>
+<main>
+<h1>Kebijakan Privasi</h1>
+<p class="tgl">Berlaku sejak [TANGGAL BERLAKU]</p>
+<p>Sekretaris AI ("aplikasi", "kami") dikelola oleh <b>[NAMA PENGELOLA]</b>. Kebijakan ini menjelaskan data apa yang kami proses, untuk apa, di mana disimpan, dan hak Anda, sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
+
+<h2>1. Prinsip utama</h2>
+<p>Isi catatan Anda disimpan di <b>Google Drive Anda sendiri</b>, di folder "Sekretaris AI". Kami tidak menyimpan salinan isi catatan Anda di server kami.</p>
+
+<h2>2. Data yang diproses</h2>
+<table>
+<tr><th>Data</th><th>Tujuan</th><th>Disimpan di</th></tr>
+<tr><td>Email dan nama akun Google</td><td>Mengenali akun, masa coba, dan langganan</td><td>Server aplikasi (spreadsheet milik pengelola)</td></tr>
+<tr><td>Waktu daftar dan terakhir masuk, ID spreadsheet dan folder data Anda</td><td>Menghubungkan akun dengan data Anda di Drive</td><td>Server aplikasi</td></tr>
+<tr><td>Jumlah pemakaian AI</td><td>Menghitung jatah masa coba dan kuota harian</td><td>Server aplikasi</td></tr>
+<tr><td>Instruksi, kategori, profil "Tentang Anda", dan kunci API Gemini Anda (bila diisi)</td><td>Fungsi utama aplikasi</td><td>Spreadsheet di Google Drive Anda</td></tr>
+<tr><td>Transaksi langganan dan bukti transfer</td><td>Memverifikasi pembayaran</td><td>Server aplikasi dan folder privat di Google Drive pengelola</td></tr>
+<tr><td>Agenda (bila fitur Calendar dinyalakan)</td><td>Membuat acara dan pengingat</td><td>Google Calendar Anda</td></tr>
+</table>
+<p>Kami <b>tidak</b> menyimpan kata sandi Anda, tidak memasang iklan, dan tidak menjual data kepada pihak mana pun.</p>
+
+<h2>3. Izin Google yang diminta</h2>
+<ul>
+<li><b>Profil dan email</b> (openid, email, profile): untuk masuk.</li>
+<li><b>Google Drive, terbatas pada file yang dibuat aplikasi</b> (drive.file): untuk membuat dan membaca folder serta spreadsheet Sekretaris AI. Aplikasi tidak dapat melihat file lain di Drive Anda.</li>
+<li><b>Google Calendar, acara</b> (calendar.events): hanya diminta bila Anda menyalakan fitur Calendar, untuk membuat acara dari agenda yang Anda simpan.</li>
+</ul>
+<p>Penggunaan dan pengiriman informasi yang diterima dari Google API oleh Sekretaris AI mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, termasuk persyaratan <i>Limited Use</i>.</p>
+
+<h2>4. Pemrosesan oleh AI (Google Gemini)</h2>
+<p>Untuk memilah instruksi, teks atau rekaman suara Anda dikirim ke Google Gemini.</p>
+<ul>
+<li>Saat memakai <b>masa coba, kuota langganan, atau lisensi</b>, instruksi diteruskan melalui server aplikasi ke Gemini memakai kunci API milik pengelola. Server hanya meneruskan, tidak menyimpan isinya.</li>
+<li>Saat memakai <b>kunci API Gemini Anda sendiri</b>, aplikasi menghubungi Gemini langsung dari perangkat Anda.</li>
+</ul>
+<p class="kotak">Pada layanan Gemini tingkat gratis, Google dapat memakai isi permintaan untuk mengembangkan produknya. <b>Jangan mendiktekan</b> NIK, nomor rekening, kata sandi, data kesehatan, atau data pribadi orang lain.</p>
+
+<h2>5. Penyimpanan dan penghapusan</h2>
+<ul>
+<li>Bukti transfer disimpan paling lama <b>12 bulan</b>, lalu dihapus otomatis. Catatan transaksi disimpan untuk keperluan pembukuan.</li>
+<li>Cadangan mingguan data server disimpan paling banyak 8 salinan terakhir.</li>
+<li>Data di Drive dan Calendar Anda sepenuhnya di bawah kendali Anda: Anda dapat menghapus folder "Sekretaris AI" kapan saja.</li>
+</ul>
+
+<h2>6. Keamanan</h2>
+<p>Setiap permintaan ke server diverifikasi dengan token Google. Folder bukti transfer bersifat privat dan hanya dapat dibuka admin. Kunci API Gemini Anda tersimpan di spreadsheet Anda sendiri; jangan bagikan spreadsheet tersebut.</p>
+
+<h2>7. Hak Anda</h2>
+<p>Anda berhak mengakses, memperbaiki, meminta salinan, dan meminta penghapusan data akun Anda di server aplikasi, serta menarik persetujuan. Kirim permintaan ke <b>[EMAIL PENGELOLA]</b>; kami menanggapinya paling lambat 3×24 jam (hari kerja). Anda juga dapat mencabut akses aplikasi kapan saja melalui <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">pengaturan akun Google</a>.</p>
+
+<h2>8. Anak di bawah umur</h2>
+<p>Aplikasi tidak ditujukan bagi anak di bawah 13 tahun. Pengguna di bawah 18 tahun sebaiknya memakai aplikasi dengan sepengetahuan orang tua atau wali.</p>
+
+<h2>9. Perubahan kebijakan</h2>
+<p>Perubahan penting akan diumumkan di aplikasi sebelum berlaku. Tanggal berlaku di atas menunjukkan versi terbaru.</p>
+
+<h2>10. Kontak</h2>
+<p>[NAMA PENGELOLA] · [EMAIL PENGELOLA] · [KOTA]</p>
+</main>
+<footer>Sekretaris AI · <a href="privasi.html">Kebijakan Privasi</a> · <a href="syarat.html">Syarat dan Ketentuan</a> · Kontak: [EMAIL PENGELOLA]</footer>
+</body></html>
